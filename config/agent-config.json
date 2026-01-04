@@ -1,0 +1,26 @@
+{
+  "agent": {
+    "name": "domain-controller-etw",
+    "log_level": "info"
+  },
+  "subscriptions": [
+    {
+      "name": "security-logons",
+      "channel": "Security",
+      "provider": "Microsoft-Windows-Security-Auditing",
+      "provider_guid": "{54849625-5478-4994-a5ba-3e3b0328c30d}",
+      "event_ids": [4624, 4625],
+      "keywords": [],
+      "level": "information"
+    },
+    {
+      "name": "directory-services",
+      "channel": "Directory Service",
+      "provider": "Microsoft-Windows-ActiveDirectory_DomainService",
+      "provider_guid": "{0e8478c5-3605-4e8c-8497-1e730c959516}",
+      "event_ids": [2886],
+      "keywords": [],
+      "level": "warning"
+    }
+  ]
+}
